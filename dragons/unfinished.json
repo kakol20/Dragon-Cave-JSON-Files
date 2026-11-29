@@ -3,8 +3,8 @@
     "id"    : "albino",
     "view"  : ["E0aHw"],
     "adults": 0,
-    "hatch" : 0,
-    "date"  : 202611240055,
+    "hatch" : 1,
+    "date"  : 202611290137,
     "done"  : false
   },
   {
@@ -110,16 +110,16 @@
     "id"    : "mint",
     "view"  : ["ev76K", "l5BUj", "SQTzr"],
     "adults": 2,
-    "hatch" : 0,
-    "date"  : 202611240056,
+    "hatch" : 1,
+    "date"  : 202611290131,
     "done"  : false
   },
   {
     "id"    : "neotropical",
     "view"  : ["K3aKc", "hroQx", "rcL3I"],
     "adults": 2,
-    "hatch" : 0,
-    "date"  : 202611232359,
+    "hatch" : 1,
+    "date"  : 202611290127,
     "done"  : false
   },
   {
@@ -166,24 +166,24 @@
     "id"    : "split",
     "view"  : ["MgxTB", "0JbXY", "N1H5d"],
     "adults": 0,
-    "hatch" : 1,
-    "date"  : 202611240058,
+    "hatch" : 3,
+    "date"  : 202611290138,
     "done"  : false
   },
   {
     "id"    : "stone",
     "view"  : ["dz8K2"],
     "adults": 0,
-    "hatch" : 0,
-    "date"  : 202611240057,
+    "hatch" : 1,
+    "date"  : 202611290133,
     "done"  : false
   },
   {
     "id"    : "two-finn",
     "view"  : ["d4wTd", "E9LfC", "VcCSx"],
     "adults": 2,
-    "hatch" : 0,
-    "date"  : 202611240059,
+    "hatch" : 1,
+    "date"  : 202611290126,
     "done"  : false
   },
   {

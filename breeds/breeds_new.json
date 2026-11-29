@@ -21,6 +21,12 @@
     "description" : "This breed is unknown",
     "encyclopedia": "https://dragcave.net/dragonopedia/0"
   },
+  "albino"         : {
+    "name": ["Albino Dragon"],
+    "img": ["https://s.dcave.net/cache/images/1/1pdn43p.gif"],
+    "description": "You can see the baby dragon curled up inside this translucent egg",
+    "encyclopedia": "https://dragcave.net/dragonopedia/3"
+  },
   "arcana"         : {
     "name": ["Arcana Dragon"],
     "img": ["https://s.dcave.net/cache/images/8/8ymxrb.png"],
@@ -290,6 +296,12 @@
     "img"         : ["https://s.dcave.net/cache/images/1/1xfu0rc.png"],
     "description" : "This egg is split down the middle into two colors",
     "encyclopedia": "https://dragcave.net/dragonopedia/1"
+  },
+  "stone"          : {
+    "name": ["Stone Dragon"],
+    "img": ["https://s.dcave.net/cache/images/g/gwtr2u.gif"],
+    "description": "This egg is heavy and rough, as if it were made out of rock",
+    "encyclopedia": "https://dragcave.net/dragonopedia/101"
   },
   "tetra"          : {
     "name"        : ["Tetra Dragon"],

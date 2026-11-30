@@ -1,10 +1,10 @@
 [
   {
     "id"    : "albino",
-    "view"  : ["E0aHw"],
+    "view"  : ["E0aHw", "m6tve"],
     "adults": 0,
     "hatch" : 1,
-    "date"  : 202611290137,
+    "date"  : 202611250259,
     "done"  : false
   },
   {
@@ -24,6 +24,14 @@
     "done"  : false
   },
   {
+    "id"    : "candelabra",
+    "view"  : ["aBoa8"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202611250159,
+    "done"  : false
+  },
+  {
     "id"    : "dorsal",
     "view"  : ["Li91g", "xwWyN", "IgMHW", "XUC1p"],
     "adults": 4,
@@ -37,6 +45,14 @@
     "adults": 2,
     "hatch" : 1,
     "date"  : 202611290033,
+    "done"  : false
+  },
+  {
+    "id"    : "equinox",
+    "view"  : ["Lygc8"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202611250159,
     "done"  : false
   },
   {
@@ -64,6 +80,14 @@
     "done"  : false
   },
   {
+    "id"    : "gilded",
+    "view"  : ["ugXS7"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202611250159,
+    "done"  : false
+  },
+  {
     "id"    : "hellhorse",
     "view"  : ["dcdHp"],
     "adults": 1,
@@ -75,11 +99,11 @@
     "id"    : "hunter",
     "view"  : [
       "xgtQD", "9ifDR", "xiPvL", "d35KL", "0FelE", "SjUlB", "tY1M2", "jDHnr",
-      "2Ruyu", "ZPNat", "37wO1", "fUkMV"
+      "2Ruyu", "ZPNat", "37wO1", "fUkMV", "sFG2v"
     ],
     "adults": 11,
     "hatch" : 1,
-    "date"  : 202611290032,
+    "date"  : 202611250159,
     "done"  : false
   },
   {
@@ -120,6 +144,14 @@
     "adults": 2,
     "hatch" : 1,
     "date"  : 202611290127,
+    "done"  : false
+  },
+  {
+    "id"    : "olive",
+    "view"  : ["waYeH"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202611250159,
     "done"  : false
   },
   {
@@ -172,10 +204,10 @@
   },
   {
     "id"    : "stone",
-    "view"  : ["dz8K2"],
+    "view"  : ["dz8K2", "hU6cP"],
     "adults": 0,
     "hatch" : 1,
-    "date"  : 202611290133,
+    "date"  : 202611250159,
     "done"  : false
   },
   {

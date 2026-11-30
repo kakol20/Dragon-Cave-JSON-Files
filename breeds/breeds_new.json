@@ -87,6 +87,12 @@
     "description" : "The pattern on this egg's shell is unsettling",
     "encyclopedia": "https://dragcave.net/dragonopedia/1583"
   },
+  "candelabra"     : {
+    "name"        : ["Candelabra Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/1/124x9sd.gif"],
+    "description" : "This mottled red egg almost glows from within",
+    "encyclopedia": "https://dragcave.net/dragonopedia/174"
+  },
   "cassare"        : {
     "name"        : ["Cassare Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1uwygva.gif"],
@@ -117,6 +123,12 @@
     "description" : "Starlight shimmers across this egg's iridescent shell",
     "encyclopedia": "https://dragcave.net/dragonopedia/1671"
   },
+  "equinox"        : {
+    "name"        : ["Equinox Drago"],
+    "img"         : ["https://s.dcave.net/cache/images/t/th5krr.png"],
+    "description" : "This egg shakes slightly when taken out of the light",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1674"
+  },
   "fell"           : {
     "name"        : ["Fell Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1vum3jg.png"],
@@ -134,6 +146,12 @@
     "img"         : ["https://s.dcave.net/cache/images/7/7md3e5.gif"],
     "description" : "This shiny egg gives you a headache when you get close",
     "encyclopedia": "https://dragcave.net/dragonopedia/1657"
+  },
+  "gilded"         : {
+    "name"        : ["Gilded Bloodscale Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1rqwuqi.gif"],
+    "description" : "This egg glitters oddly in the light",
+    "encyclopedia": "https://dragcave.net/dragonopedia/10"
   },
   "gilgrot"        : {
     "name"        : ["Gilgrot Dragon"],
@@ -242,6 +260,12 @@
     "img"         : ["https://s.dcave.net/cache/images/1/1iyo6bj.png"],
     "description" : "This dense, crystalline egg seems dangerously unstable",
     "encyclopedia": "https://dragcave.net/dragonopedia/172"
+  },
+  "olive"          : {
+    "name"        : ["Olive Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/e/ey2oic.gif"],
+    "description" : "This egg smells musty, like rotting leaves",
+    "encyclopedia": "https://dragcave.net/dragonopedia/74"
   },
   "pastel"         : {
     "name"        : ["Pastel Dragon"],

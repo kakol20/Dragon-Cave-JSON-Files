@@ -40,14 +40,6 @@
     "done"  : false
   },
   {
-    "id"    : "elux",
-    "view"  : ["Mjquz", "lOqqa", "7xboX"],
-    "adults": 2,
-    "hatch" : 1,
-    "date"  : 202611290033,
-    "done"  : false
-  },
-  {
     "id"    : "equinox",
     "view"  : ["Lygc8"],
     "adults": 0,
@@ -69,14 +61,6 @@
     "adults": 6,
     "hatch" : 0,
     "date"  : 202610070606,
-    "done"  : false
-  },
-  {
-    "id"    : "geminae",
-    "view"  : ["NtG7z", "0RQiS", "WjwXB"],
-    "adults": 2,
-    "hatch" : 1,
-    "date"  : 202611290035,
     "done"  : false
   },
   {
@@ -197,8 +181,8 @@
   {
     "id"    : "split",
     "view"  : ["MgxTB", "0JbXY", "N1H5d"],
-    "adults": 0,
-    "hatch" : 3,
+    "adults": 1,
+    "hatch" : 2,
     "date"  : 202611290138,
     "done"  : false
   },

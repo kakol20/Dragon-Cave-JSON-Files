@@ -195,6 +195,12 @@
     "description" : "This egg has icicles forming on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/61"
   },
+  "incense"        : {
+    "name"        : ["Incense Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/z/zjl1ro.gif"],
+    "description" : "This egg smells faintly of smoke and herbs",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1742"
+  },
   "kovos"          : {
     "name"        : ["Kovos Pygmy"],
     "img"         : ["https://s.dcave.net/cache/images/l/lgvlm2.png"],

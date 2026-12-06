@@ -75,6 +75,12 @@
     "description" : "This egg is covered in pale blue spots",
     "encyclopedia": "https://dragcave.net/dragonopedia/180"
   },
+  "brimstone"      : {
+    "name"        : ["Brimstone Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1tdt0uh.png"],
+    "description" : "This egg smells rather rancid",
+    "encyclopedia": "https://dragcave.net/dragonopedia/15"
+  },
   "brute"          : {
     "name"        : ["Brute Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1f4iqiy.png"],
@@ -338,6 +344,12 @@
     "img"         : ["https://s.dcave.net/cache/images/2/2m22tz.gif"],
     "description" : "This egg has faint markings",
     "encyclopedia": "https://dragcave.net/dragonopedia/1605"
+  },
+  "thunder"        : {
+    "name"        : ["Thunder Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/s/sp6nua.gif"],
+    "description" : "Whenever you go near this egg, your hair stands on end",
+    "encyclopedia": "https://dragcave.net/dragonopedia/112"
   },
   "tideweaver"     : {
     "name": ["Tideweaver Lindwyrm"],

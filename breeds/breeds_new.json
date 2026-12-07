@@ -380,5 +380,11 @@
     "img"         : ["https://s.dcave.net/cache/images/b/bkmcme.gif"],
     "description" : "This smooth green egg looks vaguely familiar",
     "encyclopedia": "https://dragcave.net/dragonopedia/1653"
+  },
+  "xeno-thalassa"  : {
+    "name"        : ["Xenowyrm (Thalassa)"],
+    "img"         : ["https://s.dcave.net/cache/images/6/6x2uug.gif"],
+    "description" : "Mana courses throughout this glassy egg",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1421"
   }
 }

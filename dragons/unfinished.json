@@ -2,9 +2,9 @@
   {
     "id"    : "balloon",
     "view"  : ["ursGN", "rwbZT"],
-    "adults": 1,
-    "hatch" : 1,
-    "date"  : 202612070146,
+    "adults": 2,
+    "hatch" : 0,
+    "date"  : 202612100146,
     "done"  : false
   },
   {
@@ -17,10 +17,10 @@
   },
   {
     "id"    : "candelabra",
-    "view"  : ["aBoa8", "xIvny"],
+    "view"  : ["aBoa8", "xIvny", "2xiUA"],
     "adults": 2,
     "hatch" : 0,
-    "date"  : 202612091221,
+    "date"  : 202612100404,
     "done"  : false
   },
   {
@@ -75,11 +75,12 @@
     "id"    : "hunter",
     "view"  : [
       "xgtQD", "9ifDR", "xiPvL", "d35KL", "0FelE", "SjUlB", "tY1M2", "jDHnr",
-      "2Ruyu", "ZPNat", "37wO1", "fUkMV", "sFG2v", "0BO8z"
+      "2Ruyu", "ZPNat", "37wO1", "fUkMV", "sFG2v", "0BO8z", "rLijy", "s8yqm",
+      "5QeKZ", "JdVcg"
     ],
-    "adults": 13,
-    "hatch" : 1,
-    "date"  : 202612070129,
+    "adults": 14,
+    "hatch" : 0,
+    "date"  : 202612100403,
     "done"  : false
   },
   {
@@ -104,14 +105,6 @@
     "adults": 2,
     "hatch" : 0,
     "date"  : 202612090214,
-    "done"  : false
-  },
-  {
-    "id"    : "olive",
-    "view"  : ["waYeH", "ON6iU", "qe9V9"],
-    "adults": 1,
-    "hatch" : 2,
-    "date"  : 202612070135,
     "done"  : false
   },
   {
@@ -180,18 +173,18 @@
   },
   {
     "id"    : "vremya",
-    "view"  : ["WHdir", "Kza47"],
+    "view"  : ["WHdir", "Kza47", "FRQq5"],
     "adults": 2,
     "hatch" : 0,
-    "date"  : 202612090211,
+    "date"  : 202612100406,
     "done"  : false
   },
   {
     "id"    : "xeno-thalassa",
     "view"  : ["gKKq0", "HagR5"],
-    "adults": 0,
-    "hatch" : 2,
-    "date"  : 202612070149,
+    "adults": 2,
+    "hatch" : 0,
+    "date"  : 202612100149,
     "done"  : false
   }
 ]

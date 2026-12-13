@@ -27,11 +27,23 @@
     "description": "You can see the baby dragon curled up inside this translucent egg",
     "encyclopedia": "https://dragcave.net/dragonopedia/3"
   },
+  "anagallis"      : {
+    "name"        : ["Anagallis Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1vbq2os.png"],
+    "description" : "This delicately patterned egg is sitting in the sunshine",
+    "encyclopedia": "https://dragcave.net/dragonopedia/4"
+  },
   "arcana"         : {
     "name": ["Arcana Dragon"],
     "img": ["https://s.dcave.net/cache/images/8/8ymxrb.png"],
     "description": "This egg has reflective spots that remind you of gems, or eyes",
     "encyclopedia": "https://dragcave.net/dragonopedia/1631"
+  },
+  "archelonian"    : {
+    "name"        : ["Archelonian Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/2/2bibvo.png"],
+    "description" : "This beautifully patterned egg was buried close to shore",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1757"
   },
   "aria"           : {
     "name"        : ["Aria Dragon"],
@@ -68,6 +80,12 @@
     "img": ["https://s.dcave.net/cache/images/8/83rnas.gif"],
     "description": "This egg shines brilliantly in moonlight, and is covered in red spots",
     "encyclopedia": "https://dragcave.net/dragonopedia/9"
+  },
+  "blue-banded"    : {
+    "name"        : ["Blue-Banded Dragon"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1isdbws.gif"],
+    "description" : "This egg is covered in thick blue stripes",
+    "encyclopedia": "https://dragcave.net/dragonopedia/11"
   },
   "boreal"         : {
     "name"        : ["Boreal Dragon"],
@@ -164,6 +182,12 @@
     "img"         : ["https://s.dcave.net/cache/images/8/8cplc4.webp"],
     "description" : "The shell of this rough egg is incredibly tough",
     "encyclopedia": "https://dragcave.net/dragonopedia/1810"
+  },
+  "gold-horned"    : {
+    "name"        : ["Gold-horned Tangar"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1v6o8q2.gif"],
+    "description" : "This egg has bright orange and green markings",
+    "encyclopedia": "https://dragcave.net/dragonopedia/109"
   },
   "grave"          : {
     "name"        : ["Grave Dragon"],

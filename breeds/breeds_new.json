@@ -315,6 +315,24 @@
     "description" : "This tiny egg has a bold red streak on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/1615"
   },
+  "sapphire"       : {
+    "name"        : [
+      "Sapphire Dragon (Blue)",
+      "Sapphire Dragon (Pink)",
+      "Sapphire Dragon (Yellow)"
+    ],
+    "img"         : [
+      "https://s.dcave.net/cache/images/8/8itcaf.gif",
+      "https://s.dcave.net/cache/images/1/1e9fi2u.gif",
+      "https://s.dcave.net/cache/images/8/8itcaf.gif"
+    ],
+    "description" : [
+      "This egg looks like a beautiful blue stone",
+      "This egg looks like a beautiful pink stone",
+      "This egg looks like a beautiful yellow stone"
+    ],
+    "encyclopedia": "https://dragcave.net/dragonopedia/168"
+  },
   "script"         : {
     "name"        : ["Script Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/19vqfx5.gif"],
@@ -339,6 +357,20 @@
     "description": "This dark egg has bright flecks that almost seem to move as they catch the light",
     "encyclopedia": "https://dragcave.net/dragonopedia/1738"
   },
+  "sonata"         : {
+    "name"        : [
+      "Sonata Dragon (Cirion)",
+      "Sonata Dragon (Aurax)",
+      "Sonata Dragon (Eclipse)"
+    ],
+    "img"         : [
+      "https://s.dcave.net/cache/images/1/1xifw6v.gif",
+      "https://s.dcave.net/cache/images/8/8itcaf.gif",
+      "https://s.dcave.net/cache/images/8/8itcaf.gif"
+    ],
+    "description" : "This egg glows with the light of the moon",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1732"
+  },
   "sophrosyne"     : {
     "name"        : ["Sophrosyne Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1oeoex3.gif"],
@@ -362,6 +394,12 @@
     "img": ["https://s.dcave.net/cache/images/g/gwtr2u.gif"],
     "description": "This egg is heavy and rough, as if it were made out of rock",
     "encyclopedia": "https://dragcave.net/dragonopedia/101"
+  },
+  "temple"         : {
+    "name"        : ["Temple Wyrm"],
+    "img"         : ["https://s.dcave.net/cache/images/v/vmpdpe.gif"],
+    "description" : "This egg has a winding pattern on it",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1700"
   },
   "tetra"          : {
     "name"        : ["Tetra Dragon"],
@@ -404,6 +442,12 @@
     "img"         : ["https://s.dcave.net/cache/images/b/bkmcme.gif"],
     "description" : "This smooth green egg looks vaguely familiar",
     "encyclopedia": "https://dragcave.net/dragonopedia/1653"
+  },
+  "xeno-astrapi"   : {
+    "name"        : ["Xenowyrm (Astrapi)"],
+    "img"         : ["https://s.dcave.net/cache/images/p/pgnu1n.gif"],
+    "description" : "Mana courses throughout this glassy egg",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1425"
   },
   "xeno-thalassa"  : {
     "name"        : ["Xenowyrm (Thalassa)"],

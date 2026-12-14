@@ -3,16 +3,16 @@
     "id"    : "anagallis",
     "view"  : ["PAnDz"],
     "adults": 0,
-    "hatch" : 0,
-    "date"  : 202612101759,
+    "hatch" : 1,
+    "date"  : 202612131913,
     "done"  : false
   },
   {
     "id"    : "archelonian",
-    "view"  : ["2cEqo"],
+    "view"  : ["2cEqo", "zIBcn"],
     "adults": 0,
-    "hatch" : 0,
-    "date"  : 202612101759,
+    "hatch" : 1,
+    "date"  : 202612120059,
     "done"  : false
   },
   {
@@ -35,8 +35,8 @@
     "id"    : "blue-banded",
     "view"  : ["f927i"],
     "adults": 0,
-    "hatch" : 0,
-    "date"  : 202612110359,
+    "hatch" : 1,
+    "date"  : 202612140308,
     "done"  : false
   },
   {
@@ -75,8 +75,8 @@
     "id"    : "floret_iris",
     "view"  : ["B2rS5", "B6WB4", "5ikSf", "J6SvN", "wpA3t", "xeaaA", "FzCUW"],
     "adults": 6,
-    "hatch" : 0,
-    "date"  : 202612110759,
+    "hatch" : 1,
+    "date"  : 202612140704,
     "done"  : false
   },
   {
@@ -91,8 +91,8 @@
     "id"    : "gold-horned",
     "view"  : ["OsJNx", "ZARSp"],
     "adults": 0,
-    "hatch" : 0,
-    "date"  : 202612110759,
+    "hatch" : 2,
+    "date"  : 202612140644,
     "done"  : false
   },
   {
@@ -149,10 +149,18 @@
   },
   {
     "id"    : "red-tailed",
-    "view"  : ["tDoMJ"],
+    "view"  : ["tDoMJ", "pExqt"],
     "adults": 1,
     "hatch" : 0,
-    "date"  : 202611190636,
+    "date"  : 202612120659,
+    "done"  : false
+  },
+  {
+    "id"    : "sapphire",
+    "view"  : ["PxJLu"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202612120159,
     "done"  : false
   },
   {
@@ -172,6 +180,14 @@
     "done"  : false
   },
   {
+    "id"    : "sonata",
+    "view"  : ["XXMDR"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202612120159,
+    "done"  : false
+  },
+  {
     "id"    : "sophrosyne",
     "view"  : ["tAx0H"],
     "adults": 1,
@@ -183,8 +199,16 @@
     "id"    : "stone",
     "view"  : ["dz8K2", "hU6cP", "bDLWu"],
     "adults": 2,
+    "hatch" : 1,
+    "date"  : 202612140340,
+    "done"  : false
+  },
+  {
+    "id"    : "temple",
+    "view"  : ["C5el6"],
+    "adults": 0,
     "hatch" : 0,
-    "date"  : 202612110359,
+    "date"  : 202612120159,
     "done"  : false
   },
   {
@@ -209,6 +233,14 @@
     "adults": 2,
     "hatch" : 1,
     "date"  : 202612130405,
+    "done"  : false
+  },
+  {
+    "id"    : "xeno-astrapi",
+    "view"  : ["VnGqK"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202612120159,
     "done"  : false
   },
   {

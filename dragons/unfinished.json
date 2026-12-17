@@ -2,16 +2,16 @@
   {
     "id"    : "anagallis",
     "view"  : ["PAnDz"],
-    "adults": 0,
-    "hatch" : 1,
-    "date"  : 202612131913,
+    "adults": 1,
+    "hatch" : 0,
+    "date"  : 202612161913,
     "done"  : false
   },
   {
     "id"    : "archelonian",
     "view"  : ["2cEqo", "zIBcn"],
-    "adults": 0,
-    "hatch" : 2,
+    "adults": 1,
+    "hatch" : 1,
     "date"  : 202612150023,
     "done"  : false
   },
@@ -25,26 +25,26 @@
   },
   {
     "id"    : "berry",
-    "view"  : ["vCQk4", "L4YI0"],
+    "view"  : ["vCQk4", "L4YI0", "vYJOo"],
     "adults": 2,
     "hatch" : 0,
-    "date"  : 202612090212,
+    "date"  : 202612170900,
     "done"  : false
   },
   {
     "id"    : "blue-banded",
     "view"  : ["f927i"],
-    "adults": 0,
-    "hatch" : 1,
-    "date"  : 202612140308,
+    "adults": 1,
+    "hatch" : 0,
+    "date"  : 202612170310,
     "done"  : false
   },
   {
     "id"    : "dorsal",
-    "view"  : ["Li91g", "xwWyN", "IgMHW", "XUC1p"],
+    "view"  : ["Li91g", "xwWyN", "IgMHW", "XUC1p", "EUpx6"],
     "adults": 4,
     "hatch" : 0,
-    "date"  : 202611110853,
+    "date"  : 202612170854,
     "done"  : false
   },
   {
@@ -66,9 +66,9 @@
   {
     "id"    : "floret_iris",
     "view"  : ["B2rS5", "B6WB4", "5ikSf", "J6SvN", "wpA3t", "xeaaA", "FzCUW"],
-    "adults": 6,
-    "hatch" : 1,
-    "date"  : 202612140704,
+    "adults": 7,
+    "hatch" : 0,
+    "date"  : 202612170704,
     "done"  : false
   },
   {
@@ -81,10 +81,10 @@
   },
   {
     "id"    : "gold-horned",
-    "view"  : ["OsJNx", "ZARSp"],
-    "adults": 0,
-    "hatch" : 2,
-    "date"  : 202612140644,
+    "view"  : ["OsJNx", "ZARSp", "x5RC7"],
+    "adults": 2,
+    "hatch" : 0,
+    "date"  : 202612170903,
     "done"  : false
   },
   {
@@ -117,18 +117,18 @@
   },
   {
     "id"    : "incense",
-    "view"  : ["hSYpe"],
+    "view"  : ["hSYpe", "tDbri"],
     "adults": 1,
     "hatch" : 0,
-    "date"  : 202612090218,
+    "date"  : 202612170904,
     "done"  : false
   },
   {
     "id"    : "mimic",
-    "view"  : ["lO3p5", "iJciC"],
+    "view"  : ["lO3p5", "iJciC", "nwbYM"],
     "adults": 2,
     "hatch" : 0,
-    "date"  : 202612090214,
+    "date"  : 202612170901,
     "done"  : false
   },
   {
@@ -185,14 +185,6 @@
     "adults": 1,
     "hatch" : 0,
     "date"  : 202611250444,
-    "done"  : false
-  },
-  {
-    "id"    : "stone",
-    "view"  : ["dz8K2", "hU6cP", "bDLWu"],
-    "adults": 2,
-    "hatch" : 1,
-    "date"  : 202612140340,
     "done"  : false
   },
   {

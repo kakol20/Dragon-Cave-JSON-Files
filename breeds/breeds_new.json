@@ -207,6 +207,24 @@
     "description" : "This hot egg shakes violently when you touch it",
     "encyclopedia": "https://dragcave.net/dragonopedia/59"
   },
+  "holiday-2007"   : {
+    "name"        : ["Holiday Dragon (2007)"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1afsm2q.png"],
+    "description" : "This egg has a holly leaf stuck to it",
+    "encyclopedia": "https://dragcave.net/dragonopedia/21"
+  },
+  "holiday-2009"   : {
+    "name"        : ["Holiday Dragon (2009)"],
+    "img"         : ["https://s.dcave.net/cache/images/w/w6cr18.gif"],
+    "description" : "This egg fills you with holiday cheer",
+    "encyclopedia": "https://dragcave.net/dragonopedia/23"
+  },
+  "holiday-2010"   : {
+    "name"        : ["Holiday Dragon (2010)"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1t10ufm.png"],
+    "description" : "This egg shines like a holiday ribbon",
+    "encyclopedia": "https://dragcave.net/dragonopedia/24"
+  },
   "horse"          : {
     "name"        : ["Horse Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/g/g884ay.png"],

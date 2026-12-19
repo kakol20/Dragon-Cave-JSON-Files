@@ -42,12 +42,6 @@
     "Amount"     : 0
   },
   {
-    "Dragon"     : "Holly",
-    "Description": "This egg has a holly leaf stuck to it",
-    "Complete"   : false,
-    "Amount"     : 0
-  },
-  {
     "Dragon"     : "Light Weaver",
     "Description": "A warm, comforting light emanates from within this egg",
     "Complete"   : false,
@@ -74,12 +68,6 @@
   {
     "Dragon"     : "Snow",
     "Description": "This egg is surrounded by frost.",
-    "Complete"   : false,
-    "Amount"     : 0
-  },
-  {
-    "Dragon"     : "Snow Angel",
-    "Description": "This egg fills you with holiday cheer",
     "Complete"   : false,
     "Amount"     : 0
   },
@@ -114,9 +102,21 @@
     "Amount"     : 0
   },
   {
-    "Dragon"     : "Ribbon Dancer",
-    "Description": "This egg shines like a holiday ribbon",
+    "Dragon"     : "Holly",
+    "Description": "This egg has a holly leaf stuck to it",
     "Complete"   : false,
     "Amount"     : 1
+  },
+  {
+    "Dragon"     : "Snow Angel",
+    "Description": "This egg fills you with holiday cheer",
+    "Complete"   : true,
+    "Amount"     : 3
+  },
+  {
+    "Dragon"     : "Ribbon Dancer",
+    "Description": "This egg shines like a holiday ribbon",
+    "Complete"   : true,
+    "Amount"     : 4
   }
 ]

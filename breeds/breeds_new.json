@@ -225,6 +225,18 @@
     "description" : "This egg shines like a holiday ribbon",
     "encyclopedia": "https://dragcave.net/dragonopedia/24"
   },
+  "holiday-2016"   : {
+    "name"        : ["Holiday Dragon (2016)"],
+    "img"         : ["https://s.dcave.net/cache/images/1/130cimu.gif"],
+    "description" : "This egg is surrounded by frost",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1603"
+  },
+  "holiday-2023"   : {
+    "name"        : ["Holiday Dragon (2023)"],
+    "img"         : ["https://s.dcave.net/cache/images/1/183dml6.png"],
+    "description" : "Powdery snow swirls gently around this egg",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1750"
+  },
   "horse"          : {
     "name"        : ["Horse Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/g/g884ay.png"],

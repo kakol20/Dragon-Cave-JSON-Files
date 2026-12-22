@@ -24,14 +24,6 @@
     "done"  : false
   },
   {
-    "id"    : "berry",
-    "view"  : ["vCQk4", "L4YI0", "vYJOo"],
-    "adults": 2,
-    "hatch" : 1,
-    "date"  : 202612190855,
-    "done"  : false
-  },
-  {
     "id"    : "blue-banded",
     "view"  : ["f927i"],
     "adults": 1,
@@ -42,9 +34,9 @@
   {
     "id"    : "dorsal",
     "view"  : ["Li91g", "xwWyN", "IgMHW", "XUC1p", "EUpx6"],
-    "adults": 4,
-    "hatch" : 1,
-    "date"  : 202612190855,
+    "adults": 5,
+    "hatch" : 0,
+    "date"  : 202612220855,
     "done"  : false
   },
   {
@@ -77,14 +69,6 @@
     "adults": 1,
     "hatch" : 0,
     "date"  : 202612030225,
-    "done"  : false
-  },
-  {
-    "id"    : "gold-horned",
-    "view"  : ["OsJNx", "ZARSp", "x5RC7"],
-    "adults": 2,
-    "hatch" : 1,
-    "date"  : 202612190904,
     "done"  : false
   },
   {
@@ -158,17 +142,9 @@
   {
     "id"    : "incense",
     "view"  : ["hSYpe", "tDbri"],
-    "adults": 1,
-    "hatch" : 1,
-    "date"  : 202612190903,
-    "done"  : false
-  },
-  {
-    "id"    : "mimic",
-    "view"  : ["lO3p5", "iJciC", "nwbYM"],
     "adults": 2,
-    "hatch" : 1,
-    "date"  : 202612190901,
+    "hatch" : 0,
+    "date"  : 202612220904,
     "done"  : false
   },
   {

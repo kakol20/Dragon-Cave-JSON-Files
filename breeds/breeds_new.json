@@ -213,6 +213,12 @@
     "description" : "This egg has a holly leaf stuck to it",
     "encyclopedia": "https://dragcave.net/dragonopedia/21"
   },
+  "holiday-2008"   : {
+    "name"        : ["Holiday Dragon (2008)"],
+    "img"         : ["https://s.dcave.net/cache/images/e/e81pgp.gif"],
+    "description" : "This egg is covered with bright, festive stripes",
+    "encyclopedia": "https://dragcave.net/dragonopedia/22"
+  },
   "holiday-2009"   : {
     "name"        : ["Holiday Dragon (2009)"],
     "img"         : ["https://s.dcave.net/cache/images/w/w6cr18.gif"],
@@ -230,6 +236,12 @@
     "img"         : ["https://s.dcave.net/cache/images/1/130cimu.gif"],
     "description" : "This egg is surrounded by frost",
     "encyclopedia": "https://dragcave.net/dragonopedia/1603"
+  },
+  "holiday-2017"   : {
+    "name"        : ["Holiday Dragon (2017)"],
+    "img"         : ["https://s.dcave.net/cache/images/v/vn0urr.png"],
+    "description" : "This festive egg gives off comforting warmth",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1625"
   },
   "holiday-2023"   : {
     "name"        : ["Holiday Dragon (2023)"],

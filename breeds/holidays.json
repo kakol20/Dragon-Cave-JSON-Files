@@ -1,8 +1,8 @@
 [
   {
-    "Dragon": "#notes",
-    "Description": "Do three of a breed as soon as possible. They can breed all year round",
-    "Amount": 0
+    "Dragon"     : "#notes",
+    "Description": "Do three of a breed as soon as possible",
+    "Amount"     : 0
   },
   {
     "Dragon": "Aegis",
@@ -18,11 +18,6 @@
     "Dragon": "Cardinal",
     "Description": "The markings on this cloudy egg glint like gossamer in the sun",
     "Amount": 0
-  },
-  {
-    "Dragon"     : "Garland",
-    "Description": "This festive egg gives off comforting warmth",
-    "Amount"     : 0
   },
   {
     "Dragon"     : "Glystere",
@@ -70,14 +65,9 @@
     "Amount"     : 0
   },
   {
-    "Dragon"     : "Yulebuck",
-    "Description": "This egg is covered with bright, festive stripes",
-    "Amount"     : 0
-  },
-  {
-    "Dragon"     : "Snow",
-    "Description": "This egg is surrounded by frost.",
-    "Amount"     : 2
+    "Dragon"     : "Garland",
+    "Description": "This festive egg gives off comforting warmth",
+    "Amount"     : 3
   },
   {
     "Dragon"     : "Harkfrost",
@@ -90,8 +80,18 @@
     "Amount"     : 3
   },
   {
+    "Dragon"     : "Snow",
+    "Description": "This egg is surrounded by frost.",
+    "Amount"     : 3
+  },
+  {
     "Dragon"     : "Snow Angel",
     "Description": "This egg fills you with holiday cheer",
+    "Amount"     : 3
+  },
+  {
+    "Dragon"     : "Yulebuck",
+    "Description": "This egg is covered with bright, festive stripes",
     "Amount"     : 3
   },
   {

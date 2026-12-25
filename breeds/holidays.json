@@ -20,11 +20,6 @@
     "Amount": 0
   },
   {
-    "Dragon"     : "Glystere",
-    "Description": "Colorful light twinkles within this frozen egg",
-    "Amount"     : 0
-  },
-  {
     "Dragon"     : "Light Weaver",
     "Description": "A warm, comforting light emanates from within this egg",
     "Amount"     : 0
@@ -45,11 +40,6 @@
     "Amount"     : 0
   },
   {
-    "Dragon"     : "Solstice",
-    "Description": "This egg emits a soft, heartwarming glow",
-    "Amount"     : 0
-  },
-  {
     "Dragon"     : "Starsinger",
     "Description": "This egg glows with a soft, soothing light",
     "Amount"     : 0
@@ -63,6 +53,26 @@
     "Dragon"     : "Wrapping-Wing",
     "Description": "This egg has a rich, shiny pattern on it",
     "Amount"     : 0
+  },
+  {
+    "Dragon"     : "Solstice",
+    "Description": "This egg emits a soft, heartwarming glow",
+    "Amount"     : 1
+  },
+  {
+    "Dragon"     : "Glystere",
+    "Description": "Colorful light twinkles within this frozen egg",
+    "Amount"     : 2
+  },
+  {
+    "Dragon"     : "New - 2026 #1",
+    "Description": "This tiny egg is festively adorned",
+    "Amount"     : 2
+  },
+  {
+    "Dragon"     : "New - 2026 #2",
+    "Description": "This heavy egg fits perfectly in your arms",
+    "Amount"     : 2
   },
   {
     "Dragon"     : "Garland",

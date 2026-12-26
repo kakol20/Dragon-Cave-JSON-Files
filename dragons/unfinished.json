@@ -96,35 +96,11 @@
     "done"  : false
   },
   {
-    "id"    : "holiday-2008",
-    "view"  : ["IfhKQ", "Nn99V", "KYiPK"],
-    "adults": 0,
-    "hatch" : 3,
-    "date"  : 202612221929,
-    "done"  : false
-  },
-  {
     "id"    : "holiday-2013",
     "view"  : ["ugbDK"],
     "adults": 0,
     "hatch" : 0,
     "date"  : 202612250603,
-    "done"  : false
-  },
-  {
-    "id"    : "holiday-2016",
-    "view"  : ["jVVjt", "KP8gJ", "y3EFt"],
-    "adults": 2,
-    "hatch" : 1,
-    "date"  : 202612221925,
-    "done"  : false
-  },
-  {
-    "id"    : "holiday-2017",
-    "view"  : ["VzHPn", "OyB7s", "Btreu"],
-    "adults": 0,
-    "hatch" : 3,
-    "date"  : 202612221927,
     "done"  : false
   },
   {

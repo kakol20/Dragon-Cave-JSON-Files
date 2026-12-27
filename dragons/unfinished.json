@@ -97,18 +97,34 @@
   },
   {
     "id"    : "holiday-2013",
-    "view"  : ["ugbDK"],
+    "view"  : ["ugbDK", "vM2I5", "RLECq"],
     "adults": 0,
     "hatch" : 1,
-    "date"  : 202612270603,
+    "date"  : 202612211059,
+    "done"  : false
+  },
+  {
+    "id"    : "holiday-2014",
+    "view"  : ["eiQz1", "3b9z7", "3kcyW"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202612220956,
+    "done"  : false
+  },
+  {
+    "id"    : "holiday-2019",
+    "view"  : ["2y1A8"],
+    "adults": 0,
+    "hatch" : 0,
+    "date"  : 202612220957,
     "done"  : false
   },
   {
     "id"    : "holiday-2020",
-    "view"  : ["gDArU", "mWaiD"],
+    "view"  : ["gDArU", "mWaiD", "l6TOU"],
     "adults": 0,
     "hatch" : 2,
-    "date"  : 202612270556,
+    "date"  : 202612221058,
     "done"  : false
   },
   {

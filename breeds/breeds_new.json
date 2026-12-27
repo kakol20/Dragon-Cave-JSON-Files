@@ -243,6 +243,12 @@
     "description" : "This egg emits a soft, heartwarming glow",
     "encyclopedia": "https://dragcave.net/dragonopedia/27"
   },
+  "holiday-2014"   : {
+    "name"        : ["Holiday Dragon (2014)"],
+    "img"         : ["https://s.dcave.net/cache/images/1/15ul3sr.png"],
+    "description" : "This colorful egg gleams in the light",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1419"
+  },
   "holiday-2016"   : {
     "name"        : ["Holiday Dragon (2016)"],
     "img"         : ["https://s.dcave.net/cache/images/1/130cimu.gif"],
@@ -254,6 +260,12 @@
     "img"         : ["https://s.dcave.net/cache/images/v/vn0urr.png"],
     "description" : "This festive egg gives off comforting warmth",
     "encyclopedia": "https://dragcave.net/dragonopedia/1625"
+  },
+  "holiday-2019"   : {
+    "name": ["Holiday Dragon (2019)"],
+    "img": ["https://s.dcave.net/cache/images/m/m4w497.png"],
+    "description": "This egg emanates a gentle chime when met with the winter breeze",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1663"
   },
   "holiday-2020"   : {
     "name"        : ["Holiday Dragon (2020)"],

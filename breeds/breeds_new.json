@@ -237,6 +237,18 @@
     "description" : "This egg shines like a holiday ribbon",
     "encyclopedia": "https://dragcave.net/dragonopedia/24"
   },
+  "holiday-2011"   : {
+    "name"        : ["Holiday Dragon (2011)"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1pl3wqa.png"],
+    "description" : "This colorful egg is covered by a light layer of snow",
+    "encyclopedia": "https://dragcave.net/dragonopedia/25"
+  },
+  "holiday-2012"   : {
+    "name"        : ["Holiday Dragon (2012)"],
+    "img"         : ["https://s.dcave.net/cache/images/f/ftoe7w.gif"],
+    "description" : "This egg has a rich, shiny pattern on it",
+    "encyclopedia": "https://dragcave.net/dragonopedia/26"
+  },
   "holiday-2013"   : {
     "name"        : ["Holiday Dragon (2013)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1kfx97w.gif"],

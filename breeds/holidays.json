@@ -10,11 +10,6 @@
     "Amount": 0
   },
   {
-    "Dragon"     : "Blizzard Wizard",
-    "Description": "This colorful egg is covered by a light layer of snow",
-    "Amount"     : 0
-  },
-  {
     "Dragon": "Cardinal",
     "Description": "The markings on this cloudy egg glint like gossamer in the sun",
     "Amount": 0
@@ -22,11 +17,6 @@
   {
     "Dragon"     : "Light Weaver",
     "Description": "A warm, comforting light emanates from within this egg",
-    "Amount"     : 0
-  },
-  {
-    "Dragon"     : "Mistletoe",
-    "Description": "This colorful egg gleams in the light",
     "Amount"     : 0
   },
   {
@@ -45,23 +35,8 @@
     "Amount"     : 0
   },
   {
-    "Dragon": "Wintertide",
-    "Description": "This egg emanates a gentle chime when met with the winter breeze",
-    "Amount": 0
-  },
-  {
-    "Dragon"     : "Wrapping-Wing",
-    "Description": "This egg has a rich, shiny pattern on it",
-    "Amount"     : 0
-  },
-  {
-    "Dragon"     : "Solstice",
-    "Description": "This egg emits a soft, heartwarming glow",
-    "Amount"     : 1
-  },
-  {
-    "Dragon"     : "Glystere",
-    "Description": "Colorful light twinkles within this frozen egg",
+    "Dragon"     : "Blizzard Wizard",
+    "Description": "This colorful egg is covered by a light layer of snow",
     "Amount"     : 2
   },
   {
@@ -80,6 +55,11 @@
     "Amount"     : 3
   },
   {
+    "Dragon"     : "Glystere",
+    "Description": "Colorful light twinkles within this frozen egg",
+    "Amount"     : 3
+  },
+  {
     "Dragon"     : "Harkfrost",
     "Description": "Powdery snow swirls gently around this egg",
     "Amount"     : 3
@@ -90,6 +70,11 @@
     "Amount"     : 3
   },
   {
+    "Dragon"     : "Mistletoe",
+    "Description": "This colorful egg gleams in the light",
+    "Amount"     : 3
+  },
+  {
     "Dragon"     : "Snow",
     "Description": "This egg is surrounded by frost.",
     "Amount"     : 3
@@ -97,6 +82,21 @@
   {
     "Dragon"     : "Snow Angel",
     "Description": "This egg fills you with holiday cheer",
+    "Amount"     : 3
+  },
+  {
+    "Dragon"     : "Solstice",
+    "Description": "This egg emits a soft, heartwarming glow",
+    "Amount"     : 3
+  },
+  {
+    "Dragon": "Wintertide",
+    "Description": "This egg emanates a gentle chime when met with the winter breeze",
+    "Amount": 3
+  },
+  {
+    "Dragon"     : "Wrapping-Wing",
+    "Description": "This egg has a rich, shiny pattern on it",
     "Amount"     : 3
   },
   {

@@ -1,405 +1,411 @@
 {
-  "#notes"         : [
+  "#notes"             : [
     "Egg Identification: https://dragcave.fandom.com/wiki/Egg/Identification_guide",
     "JSON Editor: https://jsoneditoronline.org/"
   ],
-  "@hatch"         : {
+  "@hatch"             : {
     "name"        : ["Unknown Breed"],
     "img"         : ["https://s.dcave.net/cache/images/8/8itcaf.gif"],
     "description" : "This egg's breed is dependent on its hatchling",
     "encyclopedia": "https://dragcave.net/dragonopedia/0"
   },
-  "@new_1"         : {
+  "@new_#"             : {
     "name": ["2026-12-25 - Happy Holidays! - Breed #1"],
     "img": ["https://s.dcave.net/cache/images/8/8itcaf.gif"],
     "description": "This tiny egg is festively adorned",
     "encyclopedia": "https://forums.dragcave.net/topic/196090-2026-12-25-happy-holidays/"
   },
-  "@new_2"         : {
-    "name": ["2026-12-25 - Happy Holidays! - Breed #2"],
-    "img": ["https://s.dcave.net/cache/images/8/8itcaf.gif"],
-    "description": "This heavy egg fits perfectly in your arms",
-    "encyclopedia": "https://forums.dragcave.net/topic/196090-2026-12-25-happy-holidays/"
-  },
-  "_template"      : {
+  "_template"          : {
     "name"        : ["Unknown Breed"],
     "img"         : ["https://s.dcave.net/cache/images/8/8itcaf.gif"],
     "description" : "This breed is unknown",
     "encyclopedia": "https://dragcave.net/dragonopedia/0"
   },
-  "albino"         : {
+  "albino"             : {
     "name": ["Albino Dragon"],
     "img": ["https://s.dcave.net/cache/images/1/1pdn43p.gif"],
     "description": "You can see the baby dragon curled up inside this translucent egg",
     "encyclopedia": "https://dragcave.net/dragonopedia/3"
   },
-  "anagallis"      : {
+  "anagallis"          : {
     "name"        : ["Anagallis Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1vbq2os.png"],
     "description" : "This delicately patterned egg is sitting in the sunshine",
     "encyclopedia": "https://dragcave.net/dragonopedia/4"
   },
-  "arcana"         : {
+  "arcana"             : {
     "name": ["Arcana Dragon"],
     "img": ["https://s.dcave.net/cache/images/8/8ymxrb.png"],
     "description": "This egg has reflective spots that remind you of gems, or eyes",
     "encyclopedia": "https://dragcave.net/dragonopedia/1631"
   },
-  "archelonian"    : {
+  "archelonian"        : {
     "name"        : ["Archelonian Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/2/2bibvo.png"],
     "description" : "This beautifully patterned egg was buried close to shore",
     "encyclopedia": "https://dragcave.net/dragonopedia/1757"
   },
-  "aria"           : {
+  "aria"               : {
     "name"        : ["Aria Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1174ix7.png"],
     "description" : "This bright egg has a warm shell",
     "encyclopedia": "https://dragcave.net/dragonopedia/1586"
   },
-  "avatar-destruct": {
+  "avatar-destruct"    : {
     "name"        : ["Guardian Avatar (Destruction)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1e47g1y.gif"],
     "description" : "This smoldering egg radiates volatile energy",
     "encyclopedia": "https://dragcave.net/dragonopedia/136"
   },
-  "balloon"        : {
+  "balloon"            : {
     "name"        : ["Balloon Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/y/yzorpf.gif"],
     "description" : "This light egg is floating in the air",
     "encyclopedia": "https://dragcave.net/dragonopedia/5"
   },
-  "berry"          : {
+  "berry"              : {
     "name"        : ["Berry Drake"],
     "img"         : ["https://s.dcave.net/cache/images/w/w5qp0v.gif"],
     "description" : "Two thin stripes crisscross the shell of this egg",
     "encyclopedia": "https://dragcave.net/dragonopedia/1726"
   },
-  "black_marrow"   : {
+  "black_marrow"       : {
     "name"        : ["Black Marrow Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/13a7ips.gif"],
     "description" : "This egg is covered in a dark crust",
     "encyclopedia": "https://dragcave.net/dragonopedia/53"
   },
-  "bleeding"       : {
+  "bleeding"           : {
     "name": ["Bleeding Moon Dragon"],
     "img": ["https://s.dcave.net/cache/images/8/83rnas.gif"],
     "description": "This egg shines brilliantly in moonlight, and is covered in red spots",
     "encyclopedia": "https://dragcave.net/dragonopedia/9"
   },
-  "blue-banded"    : {
+  "blue-banded"        : {
     "name"        : ["Blue-Banded Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1isdbws.gif"],
     "description" : "This egg is covered in thick blue stripes",
     "encyclopedia": "https://dragcave.net/dragonopedia/11"
   },
-  "boreal"         : {
+  "boreal"             : {
     "name"        : ["Boreal Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1rduy9f.gif"],
     "description" : "This egg is covered in pale blue spots",
     "encyclopedia": "https://dragcave.net/dragonopedia/180"
   },
-  "brimstone"      : {
+  "brimstone"          : {
     "name"        : ["Brimstone Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1tdt0uh.png"],
     "description" : "This egg smells rather rancid",
     "encyclopedia": "https://dragcave.net/dragonopedia/15"
   },
-  "brute"          : {
+  "brute"              : {
     "name"        : ["Brute Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1f4iqiy.png"],
     "description" : "This egg is unusually large and heavy",
     "encyclopedia": "https://dragcave.net/dragonopedia/16"
   },
-  "caligene"       : {
+  "caligene"           : {
     "name"        : ["Caligene Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/9/96y5jy.png"],
     "description" : "The pattern on this egg's shell is unsettling",
     "encyclopedia": "https://dragcave.net/dragonopedia/1583"
   },
-  "candelabra"     : {
+  "candelabra"         : {
     "name"        : ["Candelabra Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/124x9sd.gif"],
     "description" : "This mottled red egg almost glows from within",
     "encyclopedia": "https://dragcave.net/dragonopedia/174"
   },
-  "cassare"        : {
+  "cassare"            : {
     "name"        : ["Cassare Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1uwygva.gif"],
     "description" : "This egg makes you feel a bit uneasy",
     "encyclopedia": "https://dragcave.net/dragonopedia/141"
   },
-  "cavern_lurker"  : {
+  "cavern_lurker"      : {
     "name"        : ["Cavern Lurker Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/101krhl.gif"],
     "description" : "This egg is wedged in a dark corner",
     "encyclopedia": "https://dragcave.net/dragonopedia/55"
   },
-  "chaliuba"       : {
+  "chaliuba"           : {
     "name"        : ["Chaliuba Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1pehaca.gif"],
     "description" : "This egg is covered in black and white stripes",
     "encyclopedia": "https://dragcave.net/dragonopedia/1759"
   },
-  "desipis"        : {
+  "desipis"            : {
     "name"        : ["Desipis Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/15h4r8u.png"],
     "description" : "Being near this egg makes it hard to think clearly",
     "encyclopedia": "https://dragcave.net/dragonopedia/1270"
   },
-  "elux"           : {
+  "elux"               : {
     "name"        : ["Elux Lucis Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/17mosku.png"],
     "description" : "Starlight shimmers across this egg's iridescent shell",
     "encyclopedia": "https://dragcave.net/dragonopedia/1671"
   },
-  "equinox"        : {
+  "equinox"            : {
     "name"        : ["Equinox Drago"],
     "img"         : ["https://s.dcave.net/cache/images/t/th5krr.png"],
     "description" : "This egg shakes slightly when taken out of the light",
     "encyclopedia": "https://dragcave.net/dragonopedia/1674"
   },
-  "fell"           : {
+  "fell"               : {
     "name"        : ["Fell Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1vum3jg.png"],
     "description" : "This mottled egg looks positively ancient",
     "encyclopedia": "https://dragcave.net/dragonopedia/1596"
   },
-  "fellwinter"     : {
+  "fellwinter"         : {
     "name"        : ["Fellwinter Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/m/ml5yo9.webp"],
     "description" : "This dense egg is so cold it burns",
     "encyclopedia": "https://dragcave.net/dragonopedia/1811"
   },
-  "geminae"        : {
+  "geminae"            : {
     "name"        : ["Geminae Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/7/7md3e5.gif"],
     "description" : "This shiny egg gives you a headache when you get close",
     "encyclopedia": "https://dragcave.net/dragonopedia/1657"
   },
-  "gilded"         : {
+  "gilded"             : {
     "name"        : ["Gilded Bloodscale Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1rqwuqi.gif"],
     "description" : "This egg glitters oddly in the light",
     "encyclopedia": "https://dragcave.net/dragonopedia/10"
   },
-  "gilgrot"        : {
+  "gilgrot"            : {
     "name"        : ["Gilgrot Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/8/8cplc4.webp"],
     "description" : "The shell of this rough egg is incredibly tough",
     "encyclopedia": "https://dragcave.net/dragonopedia/1810"
   },
-  "gold-horned"    : {
+  "gold-horned"        : {
     "name"        : ["Gold-horned Tangar"],
     "img"         : ["https://s.dcave.net/cache/images/1/1v6o8q2.gif"],
     "description" : "This egg has bright orange and green markings",
     "encyclopedia": "https://dragcave.net/dragonopedia/109"
   },
-  "grave"          : {
+  "grave"              : {
     "name"        : ["Grave Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/5/5ufs7a.png"],
     "description" : "This egg appears to have an evil grin",
     "encyclopedia": "https://dragcave.net/dragonopedia/56"
   },
-  "guardian"       : {
+  "guardian"           : {
     "name"        : ["Guardian Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/o/oy1k08.gif"],
     "description" : "This egg is sitting in front of the others",
     "encyclopedia": "https://dragcave.net/dragonopedia/50"
   },
-  "hellhorse"      : {
+  "hellhorse"          : {
     "name"        : ["Hellhorse Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1nl9691.png"],
     "description" : "This hot egg shakes violently when you touch it",
     "encyclopedia": "https://dragcave.net/dragonopedia/59"
   },
-  "holiday-2007"   : {
+  "holiday-2007"       : {
     "name"        : ["Holiday Dragon (2007)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1afsm2q.png"],
     "description" : "This egg has a holly leaf stuck to it",
     "encyclopedia": "https://dragcave.net/dragonopedia/21"
   },
-  "holiday-2008"   : {
+  "holiday-2008"       : {
     "name"        : ["Holiday Dragon (2008)"],
     "img"         : ["https://s.dcave.net/cache/images/e/e81pgp.gif"],
     "description" : "This egg is covered with bright, festive stripes",
     "encyclopedia": "https://dragcave.net/dragonopedia/22"
   },
-  "holiday-2009"   : {
+  "holiday-2009"       : {
     "name"        : ["Holiday Dragon (2009)"],
     "img"         : ["https://s.dcave.net/cache/images/w/w6cr18.gif"],
     "description" : "This egg fills you with holiday cheer",
     "encyclopedia": "https://dragcave.net/dragonopedia/23"
   },
-  "holiday-2010"   : {
+  "holiday-2010"       : {
     "name"        : ["Holiday Dragon (2010)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1t10ufm.png"],
     "description" : "This egg shines like a holiday ribbon",
     "encyclopedia": "https://dragcave.net/dragonopedia/24"
   },
-  "holiday-2011"   : {
+  "holiday-2011"       : {
     "name"        : ["Holiday Dragon (2011)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1pl3wqa.png"],
     "description" : "This colorful egg is covered by a light layer of snow",
     "encyclopedia": "https://dragcave.net/dragonopedia/25"
   },
-  "holiday-2012"   : {
+  "holiday-2012"       : {
     "name"        : ["Holiday Dragon (2012)"],
     "img"         : ["https://s.dcave.net/cache/images/f/ftoe7w.gif"],
     "description" : "This egg has a rich, shiny pattern on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/26"
   },
-  "holiday-2013"   : {
+  "holiday-2013"       : {
     "name"        : ["Holiday Dragon (2013)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1kfx97w.gif"],
     "description" : "This egg emits a soft, heartwarming glow",
     "encyclopedia": "https://dragcave.net/dragonopedia/27"
   },
-  "holiday-2014"   : {
+  "holiday-2014"       : {
     "name"        : ["Holiday Dragon (2014)"],
     "img"         : ["https://s.dcave.net/cache/images/1/15ul3sr.png"],
     "description" : "This colorful egg gleams in the light",
     "encyclopedia": "https://dragcave.net/dragonopedia/1419"
   },
-  "holiday-2016"   : {
+  "holiday-2016"       : {
     "name"        : ["Holiday Dragon (2016)"],
     "img"         : ["https://s.dcave.net/cache/images/1/130cimu.gif"],
     "description" : "This egg is surrounded by frost",
     "encyclopedia": "https://dragcave.net/dragonopedia/1603"
   },
-  "holiday-2017"   : {
+  "holiday-2017"       : {
     "name"        : ["Holiday Dragon (2017)"],
     "img"         : ["https://s.dcave.net/cache/images/v/vn0urr.png"],
     "description" : "This festive egg gives off comforting warmth",
     "encyclopedia": "https://dragcave.net/dragonopedia/1625"
   },
-  "holiday-2019"   : {
+  "holiday-2019"       : {
     "name": ["Holiday Dragon (2019)"],
     "img": ["https://s.dcave.net/cache/images/m/m4w497.png"],
     "description": "This egg emanates a gentle chime when met with the winter breeze",
     "encyclopedia": "https://dragcave.net/dragonopedia/1663"
   },
-  "holiday-2020"   : {
+  "holiday-2020"       : {
     "name"        : ["Holiday Dragon (2020)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1jr9ogq.png"],
     "description" : "Colorful light twinkles within this frozen egg",
     "encyclopedia": "https://dragcave.net/dragonopedia/1691"
   },
-  "holiday-2023"   : {
+  "holiday-2023"       : {
     "name"        : ["Holiday Dragon (2023)"],
     "img"         : ["https://s.dcave.net/cache/images/1/183dml6.png"],
     "description" : "Powdery snow swirls gently around this egg",
     "encyclopedia": "https://dragcave.net/dragonopedia/1750"
   },
-  "horse"          : {
+  "holiday-2026-dragon": {
+    "name"        : ["Holiday Dragon (2026)"],
+    "img"         : ["https://s.dcave.net/cache/images/k/kcsv7a.webp"],
+    "description" : "This heavy egg fits perfectly in your arms",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1814"
+  },
+  "holiday-2026-pygmy" : {
+    "name"        : ["Holiday Pygmy (2026)"],
+    "img"         : ["https://s.dcave.net/cache/images/r/rpfj4f.webp"],
+    "description" : "This tiny egg is festively adorned",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1815"
+  },
+  "horse"              : {
     "name"        : ["Horse Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/g/g884ay.png"],
     "description" : "This egg has strange markings on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/60"
   },
-  "hunter"         : {
+  "hunter"             : {
     "name"        : ["Hunter Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1awtld8.png"],
     "description" : "This smooth egg has a bright blue stripe on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/1740"
   },
-  "ice"            : {
+  "ice"                : {
     "name"        : ["Ice Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/n/n8l279.gif"],
     "description" : "This egg has icicles forming on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/61"
   },
-  "incense"        : {
+  "incense"            : {
     "name"        : ["Incense Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/z/zjl1ro.gif"],
     "description" : "This egg smells faintly of smoke and herbs",
     "encyclopedia": "https://dragcave.net/dragonopedia/1742"
   },
-  "kovos"          : {
+  "kovos"              : {
     "name"        : ["Kovos Pygmy"],
     "img"         : ["https://s.dcave.net/cache/images/l/lgvlm2.png"],
     "description" : "This tiny, dark egg fills you with existential dread",
     "encyclopedia": "https://dragcave.net/dragonopedia/1655"
   },
-  "lightstreak"    : {
+  "lightstreak"        : {
     "name"        : ["Lightstreak Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/u/ukzx9n.png"],
     "description" : "This egg glows vibrantly in the dark",
     "encyclopedia": "https://dragcave.net/dragonopedia/1739"
   },
-  "mandrake"       : {
+  "mandrake"           : {
     "name": ["Mandrake"],
     "img": ["https://s.dcave.net/cache/images/1/194xza7.webp"],
     "description": "This half-buried egg radiates warmth from amongst the thick undergrowth",
     "encyclopedia": "https://dragcave.net/dragonopedia/1813"
   },
-  "marocephalic"   : {
+  "marocephalic"       : {
     "name"        : ["Marocephalic Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/j/j3l3d2.png"],
     "description" : "This egg has washed up on the beach",
     "encyclopedia": "https://dragcave.net/dragonopedia/1735"
   },
-  "mimic"          : {
+  "mimic"              : {
     "name"        : ["Mimic Pygmy"],
     "img"         : ["https://s.dcave.net/cache/images/e/en8rp2.gif"],
     "description" : "This tiny glowing egg tempts you to follow its light",
     "encyclopedia": "https://dragcave.net/dragonopedia/181"
   },
-  "mint"           : {
+  "mint"               : {
     "name"        : ["Mint Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/w/wio3o9.gif"],
     "description" : "This egg is hidden behind the others, as if it is shy",
     "encyclopedia": "https://dragcave.net/dragonopedia/68"
   },
-  "mirisia"        : {
+  "mirisia"            : {
     "name"        : ["Mirisia Amphiptere"],
     "img"         : ["https://s.dcave.net/cache/images/o/ox6b06.gif"],
     "description" : "This egg emanates a peculiar smell",
     "encyclopedia": "https://dragcave.net/dragonopedia/1706"
   },
-  "moonblight"     : {
+  "moonblight"         : {
     "name"        : ["Moonblight Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1t5u25j.gif"],
     "description" : "Moonlight ripples across this fragile egg's shell",
     "encyclopedia": "https://dragcave.net/dragonopedia/1786"
   },
-  "moonstone"      : {
+  "moonstone"          : {
     "name"        : ["Moonstone Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/176zxdw.gif"],
     "description" : "This egg resembles a glowing stone",
     "encyclopedia": "https://dragcave.net/dragonopedia/69"
   },
-  "neotropical"    : {
+  "neotropical"        : {
     "name"        : ["Neotropical Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1c4y5v4.gif"],
     "description" : "This egg has strange yellow stripes",
     "encyclopedia": "https://dragcave.net/dragonopedia/71"
   },
-  "nexus"          : {
+  "nexus"              : {
     "name"        : ["Nexus Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1iyo6bj.png"],
     "description" : "This dense, crystalline egg seems dangerously unstable",
     "encyclopedia": "https://dragcave.net/dragonopedia/172"
   },
-  "olive"          : {
+  "olive"              : {
     "name"        : ["Olive Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/e/ey2oic.gif"],
     "description" : "This egg smells musty, like rotting leaves",
     "encyclopedia": "https://dragcave.net/dragonopedia/74"
   },
-  "pastel"         : {
+  "pastel"             : {
     "name"        : ["Pastel Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1psu9q9.gif"],
     "description" : "This egg was left in an ornate nest of fur and grass",
     "encyclopedia": "https://dragcave.net/dragonopedia/1766"
   },
-  "red-tailed"     : {
+  "red-tailed"         : {
     "name"        : ["Red-Tailed Wyrm"],
     "img"         : ["https://s.dcave.net/cache/images/1/1g9t577.gif"],
     "description" : "This tiny egg has a bold red streak on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/1615"
   },
-  "sapphire"       : {
+  "sapphire"           : {
     "name"        : [
       "Sapphire Dragon (Blue)",
       "Sapphire Dragon (Pink)",
@@ -417,31 +423,31 @@
     ],
     "encyclopedia": "https://dragcave.net/dragonopedia/168"
   },
-  "script"         : {
+  "script"             : {
     "name"        : ["Script Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/19vqfx5.gif"],
     "description" : "This egg is covered in mysterious patterns",
     "encyclopedia": "https://dragcave.net/dragonopedia/1616"
   },
-  "season_autumn"  : {
+  "season_autumn"      : {
     "name"        : ["Seasonal Dragon (Autumn)"],
     "img"         : ["https://s.dcave.net/cache/images/1/1f7adfm.gif"],
     "description" : "The markings on this egg match the weather outside",
     "encyclopedia": "https://dragcave.net/dragonopedia/1079"
   },
-  "shadow"         : {
+  "shadow"             : {
     "name"        : ["Shadow Walker"],
     "img"         : ["https://s.dcave.net/cache/images/b/bzzlow.png"],
     "description" : "This egg fades into the shadows",
     "encyclopedia": "https://dragcave.net/dragonopedia/54"
   },
-  "silvershade"    : {
+  "silvershade"        : {
     "name": ["Silvershade Wyvern"],
     "img": ["https://s.dcave.net/cache/images/1/1aln1t6.gif"],
     "description": "This dark egg has bright flecks that almost seem to move as they catch the light",
     "encyclopedia": "https://dragcave.net/dragonopedia/1738"
   },
-  "sonata"         : {
+  "sonata"             : {
     "name"        : [
       "Sonata Dragon (Cirion)",
       "Sonata Dragon (Aurax)",
@@ -455,85 +461,85 @@
     "description" : "This egg glows with the light of the moon",
     "encyclopedia": "https://dragcave.net/dragonopedia/1732"
   },
-  "sophrosyne"     : {
+  "sophrosyne"         : {
     "name"        : ["Sophrosyne Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1oeoex3.gif"],
     "description" : "This egg gives off a beautiful glow",
     "encyclopedia": "https://dragcave.net/dragonopedia/98"
   },
-  "soulguide"      : {
+  "soulguide"          : {
     "name": ["Soulguide Dragon"],
     "img": ["https://s.dcave.net/cache/images/r/r3n442.webp"],
     "description": "This egg emits a haunting light that draws your attention",
     "encyclopedia": "https://dragcave.net/dragonopedia/1812"
   },
-  "split"          : {
+  "split"              : {
     "name"        : ["Split Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/1/1xfu0rc.png"],
     "description" : "This egg is split down the middle into two colors",
     "encyclopedia": "https://dragcave.net/dragonopedia/1"
   },
-  "stone"          : {
+  "stone"              : {
     "name": ["Stone Dragon"],
     "img": ["https://s.dcave.net/cache/images/g/gwtr2u.gif"],
     "description": "This egg is heavy and rough, as if it were made out of rock",
     "encyclopedia": "https://dragcave.net/dragonopedia/101"
   },
-  "temple"         : {
+  "temple"             : {
     "name"        : ["Temple Wyrm"],
     "img"         : ["https://s.dcave.net/cache/images/v/vmpdpe.gif"],
     "description" : "This egg has a winding pattern on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/1700"
   },
-  "tetra"          : {
+  "tetra"              : {
     "name"        : ["Tetra Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/2/2m22tz.gif"],
     "description" : "This egg has faint markings",
     "encyclopedia": "https://dragcave.net/dragonopedia/1605"
   },
-  "thunder"        : {
+  "thunder"            : {
     "name"        : ["Thunder Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/s/sp6nua.gif"],
     "description" : "Whenever you go near this egg, your hair stands on end",
     "encyclopedia": "https://dragcave.net/dragonopedia/112"
   },
-  "tideweaver"     : {
+  "tideweaver"         : {
     "name": ["Tideweaver Lindwyrm"],
     "img": ["https://s.dcave.net/cache/images/t/tzebeg.gif"],
     "description": "This egg has vivid red stripes, reminiscent of waves and flames at once",
     "encyclopedia": "https://dragcave.net/dragonopedia/113"
   },
-  "tri_horn"       : {
+  "tri_horn"           : {
     "name"        : ["Tri-Horn Wyvern"],
     "img"         : ["https://s.dcave.net/cache/images/9/9md81r.png"],
     "description" : "This brown egg is covered in intricate designs",
     "encyclopedia": "https://dragcave.net/dragonopedia/114"
   },
-  "two-finn"       : {
+  "two-finn"           : {
     "name"        : ["Two-Finned Bluna"],
     "img"         : ["https://s.dcave.net/cache/images/1/1fyzvgm.gif"],
     "description" : "This egg has colored speckles on it",
     "encyclopedia": "https://dragcave.net/dragonopedia/12"
   },
-  "vampire"        : {
+  "vampire"            : {
     "name"        : ["Vampire Dragon"],
     "img"         : ["https://s.dcave.net/cache/images/4/4levmo.png"],
     "description" : "This egg is stone cold and smells rotten",
     "encyclopedia": "https://dragcave.net/dragonopedia/126"
   },
-  "vremya"         : {
+  "vremya"             : {
     "name"        : ["Vremya Drake"],
     "img"         : ["https://s.dcave.net/cache/images/b/bkmcme.gif"],
     "description" : "This smooth green egg looks vaguely familiar",
     "encyclopedia": "https://dragcave.net/dragonopedia/1653"
   },
-  "xeno-astrapi"   : {
+  "xeno-astrapi"       : {
     "name"        : ["Xenowyrm (Astrapi)"],
     "img"         : ["https://s.dcave.net/cache/images/p/pgnu1n.gif"],
     "description" : "Mana courses throughout this glassy egg",
     "encyclopedia": "https://dragcave.net/dragonopedia/1425"
   },
-  "xeno-thalassa"  : {
+  "xeno-thalassa"      : {
     "name"        : ["Xenowyrm (Thalassa)"],
     "img"         : ["https://s.dcave.net/cache/images/6/6x2uug.gif"],
     "description" : "Mana courses throughout this glassy egg",

@@ -1,21 +1,5 @@
 [
   {
-    "id"    : "@new_1",
-    "view"  : ["66mDS", "i3pAu"],
-    "adults": 2,
-    "hatch" : 0,
-    "date"  : 202612300601,
-    "done"  : false
-  },
-  {
-    "id"    : "@new_2",
-    "view"  : ["J0seq", "mzlrs"],
-    "adults": 2,
-    "hatch" : 0,
-    "date"  : 202612300602,
-    "done"  : false
-  },
-  {
     "id"    : "anagallis",
     "view"  : ["PAnDz"],
     "adults": 1,
@@ -117,6 +101,22 @@
     "adults": 1,
     "hatch" : 2,
     "date"  : 202612280754,
+    "done"  : false
+  },
+  {
+    "id"    : "holiday-2026-dragon",
+    "view"  : ["J0seq", "mzlrs"],
+    "adults": 2,
+    "hatch" : 0,
+    "date"  : 202612300602,
+    "done"  : false
+  },
+  {
+    "id"    : "holiday-2026-pygmy",
+    "view"  : ["66mDS", "i3pAu"],
+    "adults": 2,
+    "hatch" : 0,
+    "date"  : 202612300601,
     "done"  : false
   },
   {

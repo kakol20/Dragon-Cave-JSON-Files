@@ -35,19 +35,19 @@
     "Amount"     : 0
   },
   {
-    "Dragon"     : "Blizzard Wizard",
-    "Description": "This colorful egg is covered by a light layer of snow",
+    "Dragon"     : "Jollyheart",
+    "Description": "This heavy egg fits perfectly in your arms",
     "Amount"     : 2
   },
   {
-    "Dragon"     : "New - 2026 #1",
+    "Dragon"     : "Pikarys",
     "Description": "This tiny egg is festively adorned",
     "Amount"     : 2
   },
   {
-    "Dragon"     : "New - 2026 #2",
-    "Description": "This heavy egg fits perfectly in your arms",
-    "Amount"     : 2
+    "Dragon"     : "Blizzard Wizard",
+    "Description": "This colorful egg is covered by a light layer of snow",
+    "Amount"     : 3
   },
   {
     "Dragon"     : "Garland",

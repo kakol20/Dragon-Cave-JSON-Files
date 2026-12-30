@@ -97,10 +97,10 @@
   },
   {
     "id"    : "holiday-2011",
-    "view"  : ["s66Dn", "2vNSk"],
+    "view"  : ["s66Dn", "2vNSk", "JyDrr"],
     "adults": 0,
-    "hatch" : 2,
-    "date"  : 202612280750,
+    "hatch" : 3,
+    "date"  : 202612300940,
     "done"  : false
   },
   {

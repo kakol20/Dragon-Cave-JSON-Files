@@ -1,7 +1,7 @@
 {
   "breeds": [
     "https://raw.githubusercontent.com/kakol20/Dragon-Cave-JSON-Files/main/breeds/breeds_01.json",
-    "https://raw.githubusercontent.com/kakol20/Dragon-Cave-JSON-Files/main/breeds/breeds_new.json"
+    "https://raw.githubusercontent.com/kakol20/Dragon-Cave-JSON-Files/main/breeds/breeds_02.json"
   ],
   "jsonRepo": "https://api.github.com/repos/kakol20/Dragon-Cave-JSON-Files/branches/main",
   "dragons": [

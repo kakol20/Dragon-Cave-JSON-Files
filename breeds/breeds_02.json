@@ -485,6 +485,12 @@
     "description": "This egg is heavy and rough, as if it were made out of rock",
     "encyclopedia": "https://dragcave.net/dragonopedia/101"
   },
+  "summer_winter"      : {
+    "name"        : ["Seasonal Dragon (Winter)"],
+    "img"         : ["https://s.dcave.net/cache/images/1/1rza0j4.gif"],
+    "description" : "The markings on this egg match the weather outside",
+    "encyclopedia": "https://dragcave.net/dragonopedia/1080"
+  },
   "temple"             : {
     "name"        : ["Temple Wyrm"],
     "img"         : ["https://s.dcave.net/cache/images/v/vmpdpe.gif"],

@@ -82,25 +82,9 @@
   {
     "id"    : "holiday-2011",
     "view"  : ["s66Dn", "2vNSk", "JyDrr"],
-    "adults": 0,
-    "hatch" : 3,
-    "date"  : 202612300940,
-    "done"  : false
-  },
-  {
-    "id"    : "holiday-2012",
-    "view"  : ["Sj40G", "UIijU", "0KXw1"],
-    "adults": 0,
-    "hatch" : 3,
-    "date"  : 202612280752,
-    "done"  : false
-  },
-  {
-    "id"    : "holiday-2019",
-    "view"  : ["2y1A8", "ghByJ", "GDb4l"],
     "adults": 2,
     "hatch" : 1,
-    "date"  : 202612280754,
+    "date"  : 202612300940,
     "done"  : false
   },
   {
